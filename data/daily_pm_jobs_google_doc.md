@@ -1,29 +1,27 @@
-# StepSmart Daily PM Job Board Digest — December 26, 2026
-**Total Fresh Openings:** 22 Verified Roles
+# StepSmart Daily PM Job Board Digest — December 27, 2026
+**Total Fresh Openings:** 20 Verified Roles
 
 ---
 
 ## 📲 LinkedIn-Ready Format (Direct Copy-Paste)
 
-Freshworks - Senior Product Manager - https://www.linkedin.com/jobs/view/4490583439
+ADCI - BLR - DTA - Senior Product Manager, Technical - https://www.glassdoor.co.in/job-listing/j?jl=1010364161728
+Epam Systems - Product Manager - AI - https://www.naukri.com/job-listings-product-manager-ai-epam-systems-hyderabad-chennai-bengaluru-10-to-13-years-040926022817
+self employeed - PRODUCT MANAGER - https://www.glassdoor.co.in/job-listing/j?jl=1010364125429
+Activolt Tech Solution - Manager - Business Development (Product Manager -Switchgear) - https://in.indeed.com/viewjob?jk=c451f3d934c107f9
+Amazon - Senior Product Manager, Technical - https://www.linkedin.com/jobs/view/4506609559
+Cradlewise - Product Manager - https://www.linkedin.com/jobs/view/4505292225
+GE Vernova - Senior Product Manager - AI - https://www.linkedin.com/jobs/view/4489598791
+Google - Senior Product Manager, Google Pay - https://www.linkedin.com/jobs/view/4497555061
 IndiaMART InterMESH Limited - Product Manager - https://www.linkedin.com/jobs/view/4500594884
 Kissht - Senior Product Manager - B2C - https://www.linkedin.com/jobs/view/4506384691
-TerraTern - Product Manager - https://www.linkedin.com/jobs/view/4505291053
-Tolication - Product Manager - https://www.linkedin.com/jobs/view/4505277163
+Kwalee - Senior Product Manager - https://www.linkedin.com/jobs/view/4472585580
+LabelBlind®️ - Product Manager B2B SaaS - https://www.linkedin.com/jobs/view/4504710229
+MARS Cosmetics - Product Manager- Digital Products & AI - https://www.linkedin.com/jobs/view/4506613036
+Mondelēz International - Data Product Manager - https://www.linkedin.com/jobs/view/4490373938
+Nexedge Capital - Senior Product Manager - https://www.linkedin.com/jobs/view/4505291577
+Orchid Pharma - Product Manager - https://www.naukri.com/job-listings-product-manager-orchid-pharma-gurugram-7-to-12-years-021226013686
+Route Mobile Limited - Product Manager - https://www.linkedin.com/jobs/view/4440781227
+Target in India - Sr Product manager - https://www.linkedin.com/jobs/view/4501319023
 USP - Associate Product Manager/Product Manager (Reference Standards) - https://www.linkedin.com/jobs/view/4474321581
-Violet Infosystems Private Limited - Product Manager - https://in.indeed.com/viewjob?jk=db8622a3f1f17a74
-Crompton Greaves Consumer Electricals - Product Manager - https://www.naukri.com/job-listings-product-manager-crompton-greaves-consumer-electricals-mumbai-all-areas-2-to-6-years-251226009910
-Crompton Greaves Consumer Electricals - Product Manager - Small/Large Domestic Appliances @ Crompton - https://www.naukri.com/job-listings-product-manager-small-large-domestic-appliances-crompton-crompton-greaves-consumer-electricals-mumbai-all-areas-5-to-8-years-281026003071
-Everpure - Senior Product Manager - https://www.linkedin.com/jobs/view/4489019132
-Fam - Product Manager - https://www.linkedin.com/jobs/view/4505248389
-Guidewire Software - Product Manager, Data Platform (Data Access & Integration) - https://www.linkedin.com/jobs/view/4490099137
-HRD House - Product Manager - Pharma- CNS / Neuro Segment- Mumbai. - https://www.naukri.com/job-listings-product-manager-pharma-cns-neuro-segment-mumbai-hrd-house-mumbai-2-to-5-years-251226008905
-JFrog - Senior Product Manager - JFS - https://www.linkedin.com/jobs/view/4480769885
-Jky Management Solution - Product Manager - https://www.naukri.com/job-listings-product-manager-jky-management-solution-gurugram-3-to-6-years-251226008791
-Levi Strauss & Co. - Associate Product Manager - Sizing - https://www.linkedin.com/jobs/view/4497140165
-Microsoft - Senior Product Manager - https://www.linkedin.com/jobs/view/4498187009
-Orchid Pharma - Product Manager - https://www.linkedin.com/jobs/view/4505239263
-Razorpay - Product Manager II - AI - https://www.linkedin.com/jobs/view/4506338596
-Sabre - Senior Product Manager - https://www.linkedin.com/jobs/view/4489200668
-Sumo Logic - Senior Product Manager I - https://www.linkedin.com/jobs/view/4495773931
-nan - Product Manager - TKC - https://in.indeed.com/viewjob?jk=ff16f68053a30008
+Violet Infosystems Private Limited - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010364079169
