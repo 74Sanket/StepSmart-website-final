@@ -1,58 +1,73 @@
-# StepSmart Daily PM Job Board Digest — December 30, 2026
-**Total Fresh Openings:** 51 Verified Roles
+# StepSmart Daily PM Job Board Digest — December 31, 2026
+**Total Fresh Openings:** 66 Verified Roles
 
 ---
 
 ## 📲 LinkedIn-Ready Format (Direct Copy-Paste)
 
-ADP Private Limited - Lead Product Manager - https://www.naukri.com/job-listings-lead-product-manager-adp-pvt-ltd-chennai-7-to-10-years-301226500072
-Aditya Birla Insulators - Associate Product Manager - https://www.naukri.com/job-listings-associate-product-manager-aditya-birla-insulators-bengaluru-3-to-8-years-301226500229
-BOLD - Technical Product Manager - https://www.linkedin.com/jobs/view/4507342391
+Accenture - Product Manager - https://www.naukri.com/job-listings-product-manager-accenture-solutions-pvt-ltd-hyderabad-10-to-15-years-311226914432
+Agnotalents - Senior Technical Product Manager(12+ years) - https://www.glassdoor.co.in/job-listing/j?jl=1010366227700
+Amazon - Sr Product Manager, Amazon Wholesale - https://www.linkedin.com/jobs/view/4455786778
+Astra Security - Product Manager - https://www.naukri.com/job-listings-product-manager-astra-security-bengaluru-4-to-5-years-311226503437
+Bonanza Portfolio - Product Manager  Fintech & Wealth Tech - https://www.naukri.com/job-listings-product-manager-fintech-wealth-tech-bonanza-portfolio-mumbai-4-to-7-years-311226019452
+Cadila Pharmaceuticals Ltd - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366664110
+Circles - Sr Product Manager - https://www.naukri.com/job-listings-sr-product-manager-circles-bengaluru-10-to-15-years-311226502321
+Circles - Product Manager, Platform Product - https://www.naukri.com/job-listings-product-manager-platform-product-circles-bengaluru-7-to-12-years-311226501951
+Couchbase, Inc. - Sr Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366376441
+Cvent - Product Manager II - https://www.naukri.com/job-listings-product-manager-ii-cvent-india-pvt-ltd-gurugram-9-to-12-years-311226501328
+Exclusive Networks - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366230326
+Grexa AI - Product Manager - https://www.naukri.com/job-listings-product-manager-grexa-ai-navi-mumbai-3-to-5-years-311226501645
+Hdfc Bank - Govt Business Product Manager-Urban Local Bodies, Agri Business - https://www.naukri.com/job-listings-govt-business-product-manager-urban-local-bodies-agri-business-hdfc-bank-limited-mumbai-0-to-1-years-311226502727
+KRISHGEN BIOSYSTEMS - Biotech Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366648649
+KRISHGEN BIOSYSTEMS PRIVATE LTD - Biotech Product Manager - https://in.indeed.com/viewjob?jk=59f702decaa2b61e
+Kiotel Hospitality - Technical Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366695267
+Pricelabs - Product Manager - AI (Listing Optimizer) - https://www.naukri.com/job-listings-product-manager-ai-listing-optimizer-pricelabs-bengaluru-8-to-13-years-311226502409
+Qube Cinema - Product Manager - https://www.naukri.com/job-listings-product-manager-qube-cinema-chennai-3-to-6-years-311226500997
+Quleep - Assistant Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366291460
+Summit Consulting Services - Product Manager - Fintech Company - https://www.naukri.com/job-listings-product-manager-fintech-company-summit-consulting-services-bengaluru-12-to-18-years-311226024999
+Sun Pharma - Product Manager - https://www.naukri.com/job-listings-product-manager-sun-pharmaceutical-industries-limited-mumbai-3-to-4-years-311226500584
+Sun Pharma - Product Manager (Oncology) - https://www.naukri.com/job-listings-product-manager-oncology-sun-pharmaceutical-industries-limited-mumbai-3-to-4-years-311226500580
+Sun Pharma - Assistant Product Manager/ Product Manager - CNS - https://www.naukri.com/job-listings-assistant-product-manager-product-manager-cns-sun-pharmaceutical-industries-limited-mumbai-3-to-4-years-311226500663
+Sun Pharma - Product Manager/ Assistant Product Manager (CVD) - https://www.naukri.com/job-listings-product-manager-assistant-product-manager-cvd-sun-pharmaceutical-industries-limited-mumbai-3-to-4-years-311226500627
+Sun Pharma - Group Product Manager (Rural Chronic) - https://www.naukri.com/job-listings-group-product-manager-rural-chronic-sun-pharmaceutical-industries-limited-mumbai-8-to-13-years-311226500662
+TELUS Digital - Product Manager AI - https://www.glassdoor.co.in/job-listing/j?jl=1010366434284
+Techostinger India Private Limited - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366664778
+The Hartford - Senior Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366415620
+Thomson Reuters - Senior Product Manager, CRM & GTM Systems - https://www.naukri.com/job-listings-senior-product-manager-crm-gtm-systems-thomson-reuters-india-pvt-ltd-bengaluru-8-to-13-years-311226504865
+ValueOne Retail - Product Manager - https://www.naukri.com/job-listings-product-manager-valueone-retail-gurugram-6-to-10-years-311226010850
+Walkingtree Resources Delhi - Product Manager - https://www.naukri.com/job-listings-product-manager-walkingtree-resources-pvt-ltd-noida-5-to-8-years-311226501689
+ABB - Product Manager - https://in.indeed.com/viewjob?jk=64a04613203f53dd
+ASSPL - Karnataka - Senior Product Manager, Amazon Now - https://www.glassdoor.co.in/job-listing/j?jl=1010366144679
+Amazon - Senior Product Manager, Amazon Now - https://www.linkedin.com/jobs/view/4507378150
+Couchbase - Sr Product Manager - https://www.linkedin.com/jobs/view/4506542375
+Definer Builders - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366124644
 Definer Ventures - Product Manager - https://in.indeed.com/viewjob?jk=0e3cac6d812858cf
 Dream Solution Indore - Product Manager  Mobility - https://www.naukri.com/job-listings-product-manager-mobility-dream-solution-indore-mumbai-all-areas-15-to-20-years-301226015605
+Flowserve - Product Manager Specialist – Butterfly Valves - https://www.naukri.com/job-listings-product-manager-specialist-butterfly-valves-flowserve-india-controls-pvt-limited-bengaluru-10-to-15-years-301226926194
+Good Enough Energy Pvt Ltd - Product Manager - https://www.glassdoor.co.in/job-listing/j?jl=1010366199705
+Google - Senior Product Manager, GPay - https://www.linkedin.com/jobs/view/4499028048
+IDFC FIRST Bank - Product Manager - Savings - https://www.linkedin.com/jobs/view/4491196091
+IDfy - Product Manager -API - https://www.linkedin.com/jobs/view/4483554167
 INGRAM MICRO PLATFORM TECHNOLOGY INDIA PVT LTD - Assistant Product Manager - https://www.naukri.com/job-listings-assistant-product-manager-ingram-micro-i-pvt-ltd-mumbai-4-to-6-years-301226501536
+IndusInd Bank - Product Manager- Savings Account - https://www.linkedin.com/jobs/view/4505368544
+Ivoclar - Product Manager - https://www.naukri.com/job-listings-product-manager-ivoclar-vivadent-gurugram-8-to-9-years-301226503555
+Jobaaj Com - Associate Product Manager J132 - https://www.naukri.com/job-listings-associate-product-manager-j132-jobaaj-com-bengaluru-mumbai-all-areas-india-0-to-2-years-241226028197
 Jobaaj.com - Associate Product Manager J132 - https://www.linkedin.com/jobs/view/4506505903
+MakeMyTrip - Associate Product Manager – Payments (GCC & Global) - https://www.linkedin.com/jobs/view/4483544892
+Muthoot FinCorp (MFL) - Senior Product Manager-Gold Loan Portfolio Analytics & Business Enable - https://www.naukri.com/job-listings-senior-product-manager-gold-loan-portfolio-analytics-business-enable-muthoot-fincorp-mfl-thiruvananthapuram-10-to-15-years-031226036248
+Myntra - Senior Product Manager-Quick Commerece - https://www.linkedin.com/jobs/view/4492022315
 Nagarro - Senior Staff Consultant (AI Product Manager) - https://www.naukri.com/job-listings-senior-staff-consultant-ai-product-manager-nagarro-bengaluru-8-to-10-years-301226015213
-Navana Tech - Product Manager - https://www.naukri.com/job-listings-product-manager-navana-tech-mumbai-4-to-7-years-301226500527
 Nutricare Life Sciences Ltd. - Product Manager ( Livestock & Pets) - https://in.indeed.com/viewjob?jk=fdc9d4fa93dc1f2c
+PSA BDP - Product Manager - https://www.linkedin.com/jobs/view/4505700657
+PhonePe - Senior Product Manager - https://www.linkedin.com/jobs/view/4497915948
 Photon - Product Manager - India (EMEA Expansion)  | Photon - https://www.naukri.com/job-listings-product-manager-india-emea-expansion-photon-photon-chennai-bengaluru-8-to-13-years-301226011190
 Policybazaar - Product Manager - https://www.naukri.com/job-listings-product-manager-policybazaar-noida-gurugram-delhi-ncr-4-to-8-years-301226012165
 Rekruton Technologies - Senior Product Manager - Platform (AdTech) - https://www.naukri.com/job-listings-senior-product-manager-platform-adtech-rekruton-technologies-ahmedabad-3-to-6-years-301226500400
-SCIKIQ - Product Manager - https://www.linkedin.com/jobs/view/4505327983
 Torrent Pharmaceuticals - Assistant Product Manager - https://www.naukri.com/job-listings-assistant-product-manager-torrent-pharmaceuticals-ahmedabad-2-to-5-years-301226017358
 U.S. Bancorp India - Product Manager - https://www.naukri.com/job-listings-product-manager-u-s-bancorp-india-private-limited-chennai-8-to-12-years-301226918181
 UST - Product Manager I - https://www.naukri.com/job-listings-product-manager-i-ust-gurugram-9-to-12-years-301226500880
+Visa Consolidated Support Services India - Sr. Product Manager (Data Science/Data Analytics) - https://www.naukri.com/job-listings-sr-product-manager-data-science-data-analytics-visa-consolidated-support-services-india-pvt-ltd-bengaluru-8-to-13-years-301226922574
 Vsons Distrbutors - Product Manager - https://www.naukri.com/job-listings-product-manager-vsons-distrbutors-nagpur-6-to-9-years-301226018561
 Walking Tree - Product Manager - https://www.naukri.com/job-listings-product-manager-walking-tree-noida-hyderabad-4-to-8-years-301226010811
 Yes Bank - Product Manager- NRI -Mumbai - https://www.naukri.com/job-listings-product-manager-nri-mumbai-yes-bank-mumbai-all-areas-1-to-5-years-301226008664
-Zinnia - Senior Product Manager (Technical) - Case Management - https://www.linkedin.com/jobs/view/4447165448
-30 Sundays - Product Manager ( Consumer App ) - https://www.linkedin.com/jobs/view/4507033538
-Adalat Ai - Product Manager - https://www.naukri.com/job-listings-product-manager-adalat-ai-hyderabad-0-to-5-years-291226503025
-Advantage Club - Product Manager - https://www.naukri.com/job-listings-product-manager-advantage-club-gurugram-2-to-5-years-240925034494
-Alight Solutions - Sr. Product Owner - Health - https://www.linkedin.com/jobs/view/4496482975
-Arctic Wolf - Senior Product Manager - Managed Security Services - https://www.linkedin.com/jobs/view/4498612004
-ClarityPay - Sr. Product Manager - https://www.linkedin.com/jobs/view/4507310638
-Foxsense Innovations - Associate Technical Product Manager, Office of the CTO - https://www.naukri.com/job-listings-associate-technical-product-manager-office-of-the-cto-foxsense-innovations-hyderabad-2-to-6-years-291226503689
-HR Consultant to Snapdeal - Associate Product Manager - Finance - https://in.indeed.com/viewjob?jk=5e2ae8b20ab9b312
-Infosys - Product Manager-AI Platform - https://www.naukri.com/job-listings-product-manager-ai-platform-infosys-limited-bengaluru-8-to-13-years-291226922047
-Ingram Micro - Assistant Product Manager - https://in.indeed.com/viewjob?jk=bf401dcc5e0193d9
-Lam Research - Product Manager 4 - https://in.indeed.com/viewjob?jk=3855a7384128d41c
-Microscan Computers - Sr. Product Manager- ISP Business - https://www.naukri.com/job-listings-sr-product-manager-isp-business-microscan-computers-private-limited-mumbai-6-to-12-years-291226502206
-Moon Technolabs - Product Manager - https://in.indeed.com/viewjob?jk=2ecfe02619eb83e7
-Mpurse - Product Manager – Payment Aggregator (PA) - https://www.naukri.com/job-listings-product-manager-aggregator-pa-mpurse-services-pvt-ltd-gurugram-5-to-8-years-291226918120
-Mpurse - Product Manager – PPI (Wallets and Prepaid Cards) - https://www.naukri.com/job-listings-product-manager-ppi-wallets-and-prepaid-cards-mpurse-services-pvt-ltd-gurugram-3-to-6-years-291226918119
-National Payments Corporation of India (NPCI) - Lead - Acceptance Product Manager - https://www.naukri.com/job-listings-lead-acceptance-product-manager-national-payments-corporation-of-india-mumbai-3-to-8-years-291226503011
-Primetrace Technologies - Associate Product Manager - https://www.naukri.com/job-listings-associate-product-manager-primetrace-technologies-bengaluru-1-to-4-years-291226502800
-Skyline Payments - Product Manager - https://www.naukri.com/job-listings-product-manager-skyline-payments-pune-5-to-10-years-291226503619
-Spyne - Senior Product Manager - https://www.linkedin.com/jobs/view/4507068074
-Sumo Logic - Principal Product Manager - https://www.linkedin.com/jobs/view/4447272785
-USV - Assistant Product Manager (V) - https://www.naukri.com/job-listings-assistant-product-manager-v-usv-mumbai-all-areas-india-2-to-7-years-291226022784
-USV - Product Manager (D) - https://www.naukri.com/job-listings-product-manager-d-usv-mumbai-all-areas-india-2-to-7-years-291226020578
-USV - Product Manager - S - https://www.naukri.com/job-listings-product-manager-s-usv-mumbai-all-areas-india-2-to-7-years-291226019983
-Vensure Employer Solutions - Product Manager - https://www.linkedin.com/jobs/view/4482972913
-Verona Matchmaking - Product Manager - https://www.linkedin.com/jobs/view/4507002787
-Visa - Sr. Product Manager - https://in.indeed.com/viewjob?jk=f92fd70cfcf79718
-Visit Health - Senior Product Manager - https://www.linkedin.com/jobs/view/4495166109
-WapHire - Product Manager - https://www.linkedin.com/jobs/view/4507050267
-nan - Product Manager - https://in.indeed.com/viewjob?jk=c29e2d03b65f5b98
-nan - Product Manager / Senior Systems Engineer - https://in.indeed.com/viewjob?jk=fd76972b47b4d8d6
+nan - Senior Technical Product Manager(12+ years) - https://in.indeed.com/viewjob?jk=1e409c51652309f4
